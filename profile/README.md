@@ -1,64 +1,60 @@
-# hi  👋
+# 🏠 Homeless Team
 
-I'm just an ordinary developer with limited experience.
-I look forward to learning from everyone and improving my skills along the way.
+**Build. Create. Improve.**
 
-## 💻 Programming Languages
+Welcome to **Homeless Team** — an independent development team focused on building software, developer tools, game-related utilities, and open-source projects.
 
-### Main languages
-
-1. **C++** — currently learning deeper concepts such as pointers, OOP, and memory management
-2. **C** — used for part of the rendering system in DLL Bot
-3. **Rust** — used for CLI tools
-4. **Python** — automation scripts and AI
-5. **Lua / Luau** — Roblox scripting
-6. **C#** — GD Launcher and WinUI 3
-7. **TypeScript** — Discord bots and other projects
-
-### Languages & tools I already know
-
-* **CMake**
-* **HTML / CSS / JavaScript**
-* **Node.js**
-* **JSON**
-* **Markdown**
-
-### Lightweight scripting
-
-I use these when needed:
-
-* Batch
-* PowerShell
-* YAML
-
-## 🚀 Projects
-
-I'm currently working on various projects involving:
-
-* 🎮 Game development & modding
-* 🛠️ Developer tools
-* 🤖 Automation
-* 💻 Game-related utilities
-* 🌐 Open-source projects
-
-## 📚 Learning
-
-I'm currently focusing on improving my understanding of **C++**, especially:
-
-* Pointers & references
-* Object-oriented programming
-* Memory management
-* Low-level concepts
-
-I'm always trying to learn something new and understand how things work under the hood.
-
-## 🤝 Open Source
-
-I enjoy exploring open-source projects, learning from other developers, and contributing whenever I can.
-
-Feel free to check out my repositories!
+We believe in learning by building, exploring new technologies, and creating tools that make development easier and more enjoyable.
 
 ---
 
-> *Still learning. Still building. Still improving.*
+## 🚀 What We Do
 
+Our work focuses on several areas:
+
+- 🎮 **Game Development & Modding** — Game modifications, extensions, and utilities.
+- 🛠️ **Developer Tools** — Tools designed to improve development workflows.
+- 🤖 **Automation** — Software that simplifies repetitive tasks.
+- 💻 **Software Development** — Applications, libraries, and system-level projects.
+- 🌐 **Open Source** — Sharing projects, collaborating, and learning together.
+
+## 📦 Featured Projects
+
+| Project | Description |
+|---|---|
+| **White Bot** | A Geometry Dash mod featuring gameplay utilities, automation, and additional tools. |
+| **HIM** | Homeless Install Manager — a project focused on managing software installations and updates. |
+| **NovaEdit** | A project focused on improving the Geometry Dash editing experience. |
+
+*More projects are currently in development.*
+
+## 🧰 Technologies
+
+Our projects use a variety of technologies, including:
+
+- **Languages:** C++, C, Rust, Python, C#, TypeScript, Lua
+- **Build Systems:** CMake
+- **Frameworks & Tools:** Geode SDK, Node.js, WinUI 3
+- **Other:** Git, GitHub, JSON, YAML
+
+Our technology stack evolves depending on each project's requirements.
+
+## 🤝 Collaboration
+
+We welcome developers, contributors, and people who are interested in game development, modding, and open-source software.
+
+Whether you're interested in contributing code, reporting bugs, suggesting features, or sharing ideas, your participation is appreciated.
+
+## 📌 Our Philosophy
+
+- Build things that are useful.
+- Learn from every project.
+- Keep improving our code and ideas.
+- Support collaboration and open-source development.
+
+---
+
+<p align="center">
+  <b>Homeless Team</b><br>
+  Still building. Still improving.
+</p>
